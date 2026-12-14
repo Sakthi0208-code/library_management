@@ -1,0 +1,13 @@
+{
+ "creation": "2026-12-10 12:14:42.205348",
+ "docstatus": 0,
+ "doctype": "Dashboard Chart Source",
+ "idx": 0,
+ "modified": "2026-12-10 12:14:42.205348",
+ "modified_by": "Administrator",
+ "module": "Library_management",
+ "name": "Overdue Books by Member Chart",
+ "owner": "Administrator",
+ "source_name": "Overdue Books by Member Chart",
+ "timeseries": 0
+}

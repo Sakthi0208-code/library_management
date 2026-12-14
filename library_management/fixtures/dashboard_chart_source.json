@@ -1,0 +1,20 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Dashboard Chart Source",
+  "modified": "2026-12-10 12:14:41.518362",
+  "module": "Library_management",
+  "name": "Most Borrowed Books Chart",
+  "source_name": "Most Borrowed Books Chart",
+  "timeseries": 0
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Dashboard Chart Source",
+  "modified": "2026-12-10 12:14:42.205348",
+  "module": "Library_management",
+  "name": "Overdue Books by Member Chart",
+  "source_name": "Overdue Books by Member Chart",
+  "timeseries": 0
+ }
+]
