@@ -16,5 +16,32 @@
   "name": "Overdue Books by Member Chart",
   "source_name": "Overdue Books by Member Chart",
   "timeseries": 0
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Dashboard Chart Source",
+  "modified": "2026-12-15 13:26:41.833521",
+  "module": "Library_management",
+  "name": "Book Issue Status Chart",
+  "source_name": "Book Issue Status Chart",
+  "timeseries": 0
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Dashboard Chart Source",
+  "modified": "2026-12-15 13:26:42.624750",
+  "module": "Library_management",
+  "name": "Books by Category Chart",
+  "source_name": "Books by Category Chart",
+  "timeseries": 0
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Dashboard Chart Source",
+  "modified": "2026-12-15 13:26:42.629006",
+  "module": "Library_management",
+  "name": "Monthly Book Issues Chart",
+  "source_name": "Monthly Book Issues Chart",
+  "timeseries": 0
  }
 ]

@@ -48,12 +48,15 @@ fixtures = [
             ]]
         ]
     },
-    {
+        {
         "dt": "Dashboard Chart",
         "filters": [
             ["name", "in", [
                 "Most Borrowed Books - Custom",
-                "Overdue Books by Member - Custom"
+                "Overdue Books by Member - Custom",
+                "Book Issue Status",
+                "Books by Category",
+                "Monthly Book Issues"
             ]]
         ]
     },
@@ -62,8 +65,20 @@ fixtures = [
         "filters": [
             ["name", "in", [
                 "Most Borrowed Books Chart",
-                "Overdue Books by Member Chart"
+                "Overdue Books by Member Chart",
+                "Book Issue Status Chart",
+                "Books by Category Chart",
+                "Monthly Book Issues Chart"
             ]]
         ]
+    }
+]
+add_to_apps_screen = [
+    {
+        "name": "library_management",
+        "logo": "/assets/library_management/images/library.svg",
+        "title": "Library Management",
+        "route": "/desk/library_management/Workspaces/Library%20Management",
+        "sequence_id": 30,
     }
 ]

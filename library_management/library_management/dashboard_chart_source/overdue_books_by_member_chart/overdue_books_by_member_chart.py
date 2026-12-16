@@ -20,17 +20,13 @@ def get(
     data = frappe.db.sql(
         """
         SELECT
-            COALESCE(
-                NULLIF(bi.member_name, ''),
-                m.member_name,
-                bi.member
-            ) AS member_name,
+            m.member_name AS member_name,
             COUNT(bi.name) AS overdue_count
         FROM `tabBook Issue` bi
         INNER JOIN `tabMember` m ON m.name = bi.member
         WHERE bi.docstatus = 1
           AND bi.issue_status = 'Overdue'
-        GROUP BY bi.member, bi.member_name, m.member_name
+        GROUP BY bi.member, m.member_name
         ORDER BY overdue_count DESC
         LIMIT 10
         """,
