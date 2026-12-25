@@ -1,9 +1,13 @@
+
 {
  "actions": [],
  "allow_rename": 1,
  "creation": "2026-12-08 13:22:29.017077",
  "doctype": "DocType",
  "engine": "InnoDB",
+ "title_field": "book_name",
+ "show_title_field_in_link": 1,
+ "search_fields": "book_name,author,isbn",
  "field_order": [
   "book_details_section",
   "book_name",

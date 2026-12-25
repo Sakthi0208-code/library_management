@@ -23,19 +23,25 @@ scheduler_events = {
 }
 
 
+# Fixtures
 fixtures = [
+    # 1. Roles
     {
         "dt": "Role",
         "filters": [
             ["name", "in", ["Librarian", "Library Manager"]]
         ]
     },
+
+    # 2. Custom Fields
     {
         "dt": "Custom Field",
         "filters": [
             ["dt", "in", ["Book Issue"]]
         ]
     },
+
+    # 3. Custom Permissions
     {
         "dt": "Custom DocPerm",
         "filters": [
@@ -48,18 +54,8 @@ fixtures = [
             ]]
         ]
     },
-        {
-        "dt": "Dashboard Chart",
-        "filters": [
-            ["name", "in", [
-                "Most Borrowed Books - Custom",
-                "Overdue Books by Member - Custom",
-                "Book Issue Status",
-                "Books by Category",
-                "Monthly Book Issues"
-            ]]
-        ]
-    },
+
+    # 4. Dashboard Chart Sources
     {
         "dt": "Dashboard Chart Source",
         "filters": [
@@ -71,8 +67,59 @@ fixtures = [
                 "Monthly Book Issues Chart"
             ]]
         ]
+    },
+
+    # 5. Dashboard Charts
+    {
+        "dt": "Dashboard Chart",
+        "filters": [
+            ["name", "in", [
+                "Most Borrowed Books - Custom",
+                "Overdue Books by Member - Custom",
+                "Book Issue Status",
+                "Books by Category",
+                "Monthly Book Issues"
+            ]]
+        ]
+    },
+
+    # 6. Number Cards
+    {
+        "dt": "Number Card",
+        "filters": [
+            ["name", "in", [
+                "Total Members",
+                "Currently Issued",
+                "Overdue Books",
+                "Total Books"
+            ]]
+        ]
+    },
+
+    # 7. Query Reports
+    {
+        "dt": "Report",
+        "filters": [
+            ["name", "in", [
+                "Member Report",
+                "Overdue Books Report",
+                "Book Issue Report",
+                "Book Inventory Report"
+            ]]
+        ]
+    },
+
+    # 8. Workspace
+    {
+        "dt": "Workspace",
+        "filters": [
+            ["name", "=", "Library Management"]
+        ]
     }
 ]
+
+
+# Add to Apps Screen
 add_to_apps_screen = [
     {
         "name": "library_management",

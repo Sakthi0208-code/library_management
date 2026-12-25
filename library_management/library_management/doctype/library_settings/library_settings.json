@@ -1,0 +1,52 @@
+{
+  "doctype": "DocType",
+  "name": "Library Settings",
+  "module": "Library_management",
+  "issingle": 1,
+  "istable": 0,
+  "custom": 0,
+  "field_order": [
+    "default_borrowing_days",
+    "enable_fine",
+    "fine_per_day"
+  ],
+  "fields": [
+    {
+      "fieldname": "default_borrowing_days",
+      "label": "Default Borrowing Days",
+      "fieldtype": "Int",
+      "default": "7",
+      "reqd": 1
+    },
+    {
+      "fieldname": "enable_fine",
+      "label": "Enable Fine",
+      "fieldtype": "Check",
+      "default": "1"
+    },
+    {
+      "fieldname": "fine_per_day",
+      "label": "Fine Per Day",
+      "fieldtype": "Currency",
+      "default": "10",
+      "reqd": 1
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1
+    },
+    {
+      "role": "Librarian",
+      "read": 1,
+      "write": 1
+    },
+    {
+      "role": "Library Manager",
+      "read": 1,
+      "write": 1
+    }
+  ]
+}

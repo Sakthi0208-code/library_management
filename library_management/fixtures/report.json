@@ -1,0 +1,150 @@
+[
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "default_print_format": null,
+  "disable_prepared_report_automation": 0,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
+  "filters": [],
+  "is_standard": "No",
+  "javascript": null,
+  "json": null,
+  "letter_head": "Company Letterhead - Grey",
+  "modified": "2026-12-24 19:16:23.928492",
+  "module": "Library_management",
+  "name": "Member Report",
+  "prepared_report": 0,
+  "query": "\n            SELECT\n                name AS \"Member ID\",\n                member_name AS \"Member Name\",\n                email AS \"Email\",\n                phone AS \"Phone\",\n                membership_type AS \"Membership Type\",\n                membership_date AS \"Membership Date\",\n                status AS \"Status\"\n            FROM `tabMember`\n            ORDER BY member_name\n        ",
+  "ref_doctype": "Member",
+  "reference_report": null,
+  "report_name": "Member Report",
+  "report_script": null,
+  "report_type": "Query Report",
+  "roles": [
+   {
+    "role": "Librarian"
+   },
+   {
+    "role": "Library Manager"
+   }
+  ],
+  "snapshot_report": 0,
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "default_print_format": null,
+  "disable_prepared_report_automation": 0,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
+  "filters": [],
+  "is_standard": "No",
+  "javascript": null,
+  "json": null,
+  "letter_head": "Company Letterhead - Grey",
+  "modified": "2026-12-24 19:16:24.048050",
+  "module": "Library_management",
+  "name": "Overdue Books Report",
+  "prepared_report": 0,
+  "query": "\n            SELECT\n                bi.name AS \"Issue ID\",\n                bi.book_name AS \"Book Name\",\n                bi.member_name AS \"Member Name\",\n                bi.issue_date AS \"Issue Date\",\n                bi.due_date AS \"Due Date\",\n                DATEDIFF(CURDATE(), bi.due_date) AS \"Overdue Days\",\n                bi.fine_amount AS \"Fine Amount\",\n                bi.outstanding_amount AS \"Outstanding Amount\"\n            FROM `tabBook Issue` bi\n            WHERE bi.docstatus = 1\n              AND bi.issue_status = 'Overdue'\n            ORDER BY bi.due_date ASC\n        ",
+  "ref_doctype": "Book Issue",
+  "reference_report": null,
+  "report_name": "Overdue Books Report",
+  "report_script": null,
+  "report_type": "Query Report",
+  "roles": [
+   {
+    "role": "Librarian"
+   },
+   {
+    "role": "Library Manager"
+   }
+  ],
+  "snapshot_report": 0,
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "default_print_format": null,
+  "disable_prepared_report_automation": 0,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
+  "filters": [],
+  "is_standard": "No",
+  "javascript": null,
+  "json": null,
+  "letter_head": "Company Letterhead - Grey",
+  "modified": "2026-12-24 19:16:24.056754",
+  "module": "Library_management",
+  "name": "Book Issue Report",
+  "prepared_report": 0,
+  "query": "\n            SELECT\n                name AS \"Issue ID\",\n                book_name AS \"Book Name\",\n                member_name AS \"Member Name\",\n                issue_date AS \"Issue Date\",\n                due_date AS \"Due Date\",\n                return_data AS \"Return Date\",\n                issue_status AS \"Issue Status\",\n                docstatus AS \"Document Status\"\n            FROM `tabBook Issue`\n            ORDER BY creation DESC\n        ",
+  "ref_doctype": "Book Issue",
+  "reference_report": null,
+  "report_name": "Book Issue Report",
+  "report_script": null,
+  "report_type": "Query Report",
+  "roles": [
+   {
+    "role": "Librarian"
+   },
+   {
+    "role": "Library Manager"
+   }
+  ],
+  "snapshot_report": 0,
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "default_print_format": null,
+  "disable_prepared_report_automation": 0,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "doctype_to_sync": [],
+  "documentation_url": null,
+  "filters": [],
+  "is_standard": "No",
+  "javascript": null,
+  "json": null,
+  "letter_head": "Company Letterhead - Grey",
+  "modified": "2026-12-24 19:16:24.064910",
+  "module": "Library_management",
+  "name": "Book Inventory Report",
+  "prepared_report": 0,
+  "query": "\n            SELECT\n                name AS \"Book ID\",\n                book_name AS \"Book Name\",\n                author AS \"Author\",\n                category AS \"Category\",\n                publisher AS \"Publisher\",\n                total_copies AS \"Total Copies\",\n                available_copies AS \"Available Copies\",\n                (total_copies - available_copies) AS \"Issued Copies\"\n            FROM `tabBook`\n            ORDER BY book_name\n        ",
+  "ref_doctype": "Book",
+  "reference_report": null,
+  "report_name": "Book Inventory Report",
+  "report_script": null,
+  "report_type": "Query Report",
+  "roles": [
+   {
+    "role": "Librarian"
+   },
+   {
+    "role": "Library Manager"
+   }
+  ],
+  "snapshot_report": 0,
+  "timeout": 0
+ }
+]

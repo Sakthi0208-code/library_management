@@ -1,0 +1,213 @@
+[
+ {
+  "charts": [
+   {
+    "chart_name": "Overdue Books by Member - Custom",
+    "label": "Overdue Books by Member - Custom"
+   },
+   {
+    "chart_name": "Book Issue Status",
+    "label": "Book Issue Status"
+   },
+   {
+    "chart_name": "Most Borrowed Books - Custom",
+    "label": "Most Borrowed Books - Custom"
+   },
+   {
+    "chart_name": "Books by Category",
+    "label": "Books by Category"
+   },
+   {
+    "chart_name": "Monthly Book Issues",
+    "label": "Monthly Book Issues"
+   }
+  ],
+  "content": "[{\"id\": \"lib_header_01\", \"type\": \"header\", \"data\": {\"text\": \"\\u003cspan class=\\\"h4\\\"\\u003e\\u003cb\\u003eLibrary Dashboard\\u003c/b\\u003e\\u003c/span\\u003e\", \"col\": 12}}, {\"id\": \"lib_card_02\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Total Members\", \"col\": 3}}, {\"id\": \"lib_card_03\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Currently Issued\", \"col\": 3}}, {\"id\": \"lib_card_04\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Overdue Books\", \"col\": 3}}, {\"id\": \"bc5d75b004\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Total books\", \"col\": 3}}, {\"id\": \"lib_header_02\", \"type\": \"header\", \"data\": {\"text\": \"\\u003cspan class=\\\"h4\\\"\\u003e\\u003cb\\u003eQuick Actions\\u003c/b\\u003e\\u003c/span\\u003e\", \"col\": 12}}, {\"id\": \"lib_shortcut_01\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Books\", \"col\": 4}}, {\"id\": \"lib_shortcut_02\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Members\", \"col\": 4}}, {\"id\": \"lib_shortcut_03\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Book Issues\", \"col\": 4}}, {\"id\": \"1YGvsFQjy6\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Book Issue Status\", \"col\": 6}}, {\"id\": \"8bd9ack8Qu\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Books by Category\", \"col\": 6}}, {\"id\": \"I2Wh6vnGII\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Overdue Books by Member - Custom\", \"col\": 6}}, {\"id\": \"UlSr9aWi7a\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Most Borrowed Books - Custom\", \"col\": 6}}, {\"id\": \"HYE0q5N_1k\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Monthly Book Issues\", \"col\": 6}}, {\"id\": \"ffHi7Ga_GC\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Member Report\", \"col\": 3}}, {\"id\": \"1GI36pKgdy\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Book Issue Report\", \"col\": 3}}, {\"id\": \"R7Xzz5kITL\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Book Inventory Report\", \"col\": 3}}, {\"id\": \"a-1wzhoO6T\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Overdue Books Report\", \"col\": 3}}]",
+  "custom_blocks": [],
+  "docstatus": 0,
+  "doctype": "Workspace",
+  "external_link": null,
+  "for_user": null,
+  "hide_custom": 0,
+  "icon": null,
+  "indicator_color": "green",
+  "is_hidden": 0,
+  "label": "Library Management",
+  "link_to": null,
+  "link_type": null,
+  "links": [],
+  "modified": "2026-12-24 19:22:55.746326",
+  "module": "Library_management",
+  "module_onboarding": null,
+  "name": "Library Management",
+  "number_cards": [
+   {
+    "label": "Total Members",
+    "number_card_name": "Total Members"
+   },
+   {
+    "label": "Currently Issued",
+    "number_card_name": "Currently Issued"
+   },
+   {
+    "label": "Overdue Books",
+    "number_card_name": "Overdue Books"
+   },
+   {
+    "label": "Total books",
+    "number_card_name": "Total Books"
+   }
+  ],
+  "parent_page": "",
+  "public": 1,
+  "quick_lists": [],
+  "restrict_to_domain": null,
+  "roles": [],
+  "sequence_id": 1.0,
+  "shortcuts": [
+   {
+    "color": "Grey",
+    "doc_view": "List",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Member Report",
+    "link_to": "Member Report",
+    "report_ref_doctype": "Member",
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "Report",
+    "url": null
+   },
+   {
+    "color": "Grey",
+    "doc_view": "List",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Overdue Books Report",
+    "link_to": "Overdue Books Report",
+    "report_ref_doctype": "Book Issue",
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "Report",
+    "url": null
+   },
+   {
+    "color": null,
+    "doc_view": "",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Books",
+    "link_to": "Book",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Grey",
+    "doc_view": "List",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Book Issue Report",
+    "link_to": "Book Issue Report",
+    "report_ref_doctype": "Book Issue",
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "Report",
+    "url": null
+   },
+   {
+    "color": null,
+    "doc_view": "",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Members",
+    "link_to": "Member",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Grey",
+    "doc_view": "List",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Book Inventory Report",
+    "link_to": "Book Inventory Report",
+    "report_ref_doctype": "Book",
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "Report",
+    "url": null
+   },
+   {
+    "color": null,
+    "doc_view": "",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Book Issues",
+    "link_to": "Book Issue",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": null,
+    "doc_view": "",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Fine and Payment Overview",
+    "link_to": "Fine and Payment Overview",
+    "report_ref_doctype": "Book Issue",
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "Report",
+    "url": null
+   },
+   {
+    "color": null,
+    "doc_view": "",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Member Fine Summary",
+    "link_to": "Member Fine Summary",
+    "report_ref_doctype": "Book Issue",
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "Report",
+    "url": null
+   },
+   {
+    "color": null,
+    "doc_view": "",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Fine Payment History",
+    "link_to": "Fine Payment History",
+    "report_ref_doctype": "Fine Payment",
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "Report",
+    "url": null
+   }
+  ],
+  "standard": 0,
+  "title": "Library Management",
+  "type": "Workspace"
+ }
+]

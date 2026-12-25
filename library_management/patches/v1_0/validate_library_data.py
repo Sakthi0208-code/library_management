@@ -53,7 +53,16 @@ def execute():
                 f"Member {member.name}: Invalid membership status."
             )
 
-    # 3. Validate Book Issue records
+    # 3. Collect valid Book and Member IDs
+    valid_books = set(
+        frappe.get_all("Book", pluck="name")
+    )
+
+    valid_members = set(
+        frappe.get_all("Member", pluck="name")
+    )
+
+    # 4. Validate Book Issue records
     issues = frappe.get_all(
         "Book Issue",
         fields=[
@@ -72,17 +81,17 @@ def execute():
                 f"Book Issue {issue.name}: Invalid issue status."
             )
 
-        if not issue.book or not frappe.db.exists("Book", issue.book):
+        if not issue.book or issue.book not in valid_books:
             errors.append(
                 f"Book Issue {issue.name}: Linked Book does not exist."
             )
 
-        if not issue.member or not frappe.db.exists("Member", issue.member):
+        if not issue.member or issue.member not in valid_members:
             errors.append(
                 f"Book Issue {issue.name}: Linked Member does not exist."
             )
 
-    # Report validation results
+    # 5. Report validation results
     if errors:
         message = "\n".join(errors)
 
@@ -95,7 +104,7 @@ def execute():
             f"Library data validation failed:\n{message}"
         )
 
-    print(
+    frappe.logger("library_management").info(
         "Library Management validation completed successfully. "
         f"Books: {len(books)}, "
         f"Members: {len(members)}, "

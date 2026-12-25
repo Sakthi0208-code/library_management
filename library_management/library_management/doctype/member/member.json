@@ -1,15 +1,20 @@
+
 {
  "actions": [],
  "allow_rename": 1,
  "creation": "2026-12-08 15:38:52.951833",
  "doctype": "DocType",
  "engine": "InnoDB",
+ "title_field": "member_name",
+ "show_title_field_in_link": 1,
+ "search_fields": "member_name,email,phone",
  "field_order": [
   "members_management_section",
   "member_name",
   "email",
   "phone",
   "address",
+  "membership_type",
   "membership_date",
   "status"
  ],
@@ -46,17 +51,26 @@
    "label": "Address"
   },
   {
-   "fieldname": "status",
+   "fieldname": "membership_type",
    "fieldtype": "Select",
-   "label": "Status",
-   "options": "Active\nInactive",
-   "reqd": 1
+   "label": "Membership Type",
+   "options": "Normal\nPremium",
+   "default": "Normal",
+   "reqd": 1,
+   "in_list_view": 1
   },
   {
    "fieldname": "membership_date",
    "fieldtype": "Datetime",
    "in_list_view": 1,
    "label": "Membership Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Active\nInactive",
    "reqd": 1
   }
  ],
@@ -83,7 +97,6 @@
   }
  ],
  "row_format": "Dynamic",
- "rows_threshold_for_grid_search": 20,
  "sort_field": "modified",
  "sort_order": "DESC",
  "states": []

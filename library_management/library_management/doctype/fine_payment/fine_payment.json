@@ -1,0 +1,126 @@
+
+{
+  "doctype": "DocType",
+  "name": "Fine Payment",
+  "module": "Library_management",
+  "engine": "InnoDB",
+  "autoname": "naming_series:",
+  "is_submittable": 1,
+  "field_order": [
+    "naming_series",
+    "book_issue",
+    "book_name",
+    "member",
+    "member_name",
+    "payment_date",
+    "amount_paid",
+    "payment_mode",
+    "reference_number",
+    "remarks"
+  ],
+  "fields": [
+    {
+      "fieldname": "naming_series",
+      "label": "Series",
+      "fieldtype": "Select",
+      "options": "FP-.YYYY.-",
+      "default": "FP-.YYYY.-",
+      "hidden": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "book_issue",
+      "fieldtype": "Link",
+      "label": "Book Issue",
+      "options": "Book Issue",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "book_name",
+      "label": "Book Name",
+      "fieldtype": "Data",
+      "fetch_from": "book_issue.book_name",
+      "read_only": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "member",
+      "fieldtype": "Link",
+      "label": "Member",
+      "options": "Member",
+      "fetch_from": "book_issue.member",
+      "read_only": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "member_name",
+      "label": "Member Name",
+      "fieldtype": "Data",
+      "fetch_from": "book_issue.member_name",
+      "read_only": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "payment_date",
+      "label": "Payment Date",
+      "fieldtype": "Date",
+      "default": "Today",
+      "reqd": 1
+    },
+    {
+      "fieldname": "amount_paid",
+      "label": "Amount Paid",
+      "fieldtype": "Currency",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "payment_mode",
+      "label": "Payment Mode",
+      "fieldtype": "Select",
+      "options": "Cash\nUPI\nBank Transfer\nCard",
+      "reqd": 1
+    },
+    {
+      "fieldname": "reference_number",
+      "label": "Reference Number",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "remarks",
+      "label": "Remarks",
+      "fieldtype": "Small Text"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "submit": 1,
+      "cancel": 1,
+      "report": 1
+    },
+    {
+      "role": "Librarian",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "submit": 1,
+      "cancel": 1,
+      "report": 1
+    },
+    {
+      "role": "Library Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "submit": 1,
+      "cancel": 1,
+      "report": 1
+    }
+  ]
+}

@@ -1,27 +1,27 @@
 import frappe
-from frappe.utils import today
+from frappe.utils import today, getdate
 
 
 def update_overdue_books():
+    """Update overdue status and fine estimates for active book issues."""
 
-    overdue_issues = frappe.get_all(
+    active_issues = frappe.get_all(
         "Book Issue",
         filters={
             "docstatus": 1,
-            "issue_status": "Issued",
-            "due_date": ["<", today()]
+            "issue_status": ["in", ["Issued", "Overdue"]]
         },
-        fields=["name", "book", "member", "due_date"]
+        pluck="name"
     )
 
-    for issue in overdue_issues:
-        frappe.db.set_value(
-            "Book Issue",
-            issue.name,
-            "issue_status",
-            "Overdue"
-        )
+    for issue_name in active_issues:
+        issue = frappe.get_doc("Book Issue", issue_name)
 
-    frappe.db.commit()
+        if getdate(today()) > getdate(issue.due_date):
+            issue.db_set("issue_status", "Overdue")
 
-    print(f"Overdue records updated: {len(overdue_issues)}")
+        issue.update_fine_details()
+
+    frappe.logger("library_management").info(
+        f"Updated overdue status and fines for {len(active_issues)} issues"
+    )
